@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+
+<servlet>
+<servlet-class>controller.QueryBrowser</servlet-class>
+<servlet-name>querybrowser</servlet-name>
+</servlet>
+
+<servlet-mapping>
+
+<url-pattern>/querybrowser</url-pattern>
+<servlet-name>querybrowser</servlet-name>
+</servlet-mapping>
+
+</web-app>
